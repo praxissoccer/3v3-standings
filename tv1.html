@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Field 1 Scoreboard | Praxis 3v3</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html,body{height:100%;overflow:hidden;background:#0b0d0c;color:#fff;cursor:none}
+body{font-family:'Barlow Condensed','Arial Narrow',Arial,sans-serif;font-weight:700;font-variant-numeric:tabular-nums}
+.top{height:15vh;padding:0 3vw;display:flex;align-items:center;justify-content:space-between}.top img{height:10vh}#dv{font-size:6vh;white-space:pre}
+.main{height:69vh;display:flex;align-items:stretch;padding:0 2vw}
+.team{width:33%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#161a18;border-radius:2vh;overflow:hidden}
+.nm{width:92%;height:11vh;line-height:11vh;overflow:hidden;white-space:nowrap}.nm span{font-size:9vh;display:inline-block}
+.sc{font-size:42vh;line-height:.95;font-weight:800;color:#7ed957}.pks{font-size:5vh;height:6vh;color:#fff}
+.mid{width:34%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 1vw;overflow:hidden}
+#ph{font-size:7vh;line-height:1.1;color:#7ed957}.cw{width:100%;overflow:hidden;white-space:nowrap}#ck{font-size:27vh;line-height:1;font-weight:800;display:inline-block}#sub{font-size:5vh;height:6vh;color:#a9b3ad}
+.bot{height:16vh;padding:0 3vw;display:flex;align-items:center;font-size:6vh;white-space:pre;overflow:hidden}.bot b{color:#7ed957;margin-right:2vw}
+.lo .sc,.lo .nm{opacity:.4}.pre .sc{color:#3d4641}.hold #ck{color:#a9b3ad}.zero #ck,.zero #ph{color:#ffd34d}.ht #ck{color:#7ed957}
+@keyframes g{0%,40%,80%{background:#7ed957;color:#0b0d0c}20%,60%,100%{background:transparent;color:#7ed957}}.goal{animation:g 2.4s steps(1)}.sc{width:100%}
+#net{display:none;position:fixed;right:3vw;bottom:2vh;font-size:3vh;color:#ffd34d}
+#done{display:none;height:85vh;align-items:center;justify-content:center;flex-direction:column;font-size:9vh;text-align:center}#done b{font-size:15vh;color:#7ed957}.end #done{display:flex}.end .main,.end .bot,.end #dv{display:none}
+#ad{position:fixed;top:0;left:0;width:100%;height:100%;background:#0b0d0c;opacity:0;transition:opacity .35s;pointer-events:none}#ad.on{opacity:1}#ad img,#ad video{width:100%;height:100%;object-fit:contain;display:block}
+</style></head><body data-field="1" class="pre">
+<div class="top"><img src="logo.jpg" alt="Praxis Soccer Training"><div id="dv">Field 1</div></div>
+<div class="main"><div class="team" id="ta"><div class="nm"><span id="na"></span></div><div class="sc" id="sa">0</div><div class="pks" id="pa"></div></div>
+<div class="mid"><div id="ph">Loading</div><div class="cw"><span id="ck"></span></div><div id="sub"></div></div>
+<div class="team" id="tb"><div class="nm"><span id="nb"></span></div><div class="sc" id="sb">0</div><div class="pks" id="pb"></div></div></div>
+<div class="bot"><b id="nl">Up next</b><span id="nx"></span></div><div id="done"><b>Thanks for playing!</b>Final standings: praxissoccer.com/standings</div><div id="ad"></div><div id="net">Reconnecting</div>
+<script src="config.js?1798313434"></script><script src="core.js?1798313434"></script><script src="tv.js?1798313434"></script></body></html>
